@@ -1,0 +1,8 @@
+﻿2026-12-14T03:37:35.606Z PostgreSQL 19.0 (PGlite 0.6.3) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit
+Entorno aislado. Interfaces de Auth y Storage de prueba. Sin conexión a Supabase.
+R1 OK • Anónimo sin catálogo
+R2 OK • Perfil propio, sin escalamiento ni edición de cursos
+R3 OK • Inscripción, duplicado, cancelación, materiales y reinscripción
+R4 OK • Aislamiento entre alumnos
+R5 OK • CRUD administrador y protección de historial
+R6 OK • Política de lectura PDF por titular y conclusión

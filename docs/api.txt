@@ -1,0 +1,9 @@
+﻿2026-12-14T03:28:24.428Z Supabase API
+Auth OK. Email: true Autoconfirmación: false
+profiles Acceso anónimo bloqueado 401 42501
+courses Acceso anónimo bloqueado 401 42501
+materials Acceso anónimo bloqueado 401 42501
+notifications Acceso anónimo bloqueado 401 42501
+enrollments Acceso anónimo bloqueado 401 42501
+certificates Acceso anónimo bloqueado 401 42501
+Credenciales inválidas rechazadas invalid_credentials

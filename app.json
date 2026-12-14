@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "GTS Academy",
+    "slug": "gts-academy",
+    "version": "1.0.0",
+    "scheme": "gtsacademy",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router", "expo-secure-store", "expo-font"],
+    "android": {
+      "allowBackup": false,
+      "package": "com.genomicstrack.academy",
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.genomicstrack.academy",
+      "supportsTablet": true
+    }
+  }
+}

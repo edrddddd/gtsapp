@@ -1,0 +1,15 @@
+SHA-256 verificado 0a5270fefd69dcabbeeeec083bf0ca2530ca37c4389764d37541caf0ee0a444c
+Paquete com.genomicstrack.academy 1.0.0
+MobSF v4.7.2 Puntuación 62
+high 1
+- App can be installed on a vulnerable unpatched Android version 7.0, [minSdk=24]
+warning 8
+- Broadcast Receiver (androidx.profileinstaller.ProfileInstallReceiver) is Protected by a permission, but the protection level of the permission should be checked. Permission: android.permission.DUMP [android:exported=true]
+- Files may contain hardcoded sensitive information like usernames, passwords, keys etc.
+- MD5 is a weak hash known to have hash collisions.
+- App creates temp file. Sensitive information should never be written into a temp file.
+- Dynamic JavaScript code execution via eval(), new Function(), or setTimeout/setInterval with a string argument was detected. Executing dynamically constructed strings can lead to arbitrary code execution inside the application context.
+- Cleartext HTTP URL detected in JavaScript code. Network traffic over HTTP is vulnerable to eavesdropping and tampering; use HTTPS instead.
+- Dynamic URL passed to Linking.openURL() or InAppBrowser.open(). Ensure the URL scheme and host are strictly allowlisted before opening external or deep-linked URLs.
+- This app may contain hardcoded secrets
+Rastreadores detectados 0

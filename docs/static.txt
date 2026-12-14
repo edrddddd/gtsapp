@@ -1,0 +1,10 @@
+﻿Sin patrones de claves incrustadas en 18 archivos de código y configuración.
+Bloqueado en app.json: RECORD_AUDIO
+Bloqueado en app.json: READ_EXTERNAL_STORAGE
+Bloqueado en app.json: WRITE_EXTERNAL_STORAGE
+Bloqueado en app.json: SYSTEM_ALERT_WINDOW
+Bloqueado en app.json: USE_FINGERPRINT
+Bloqueado en app.json: USE_BIOMETRIC
+Bloqueado en app.json: VIBRATE
+Copias automáticas desactivadas en app.json
+.env excluido. Comprobación por patrones, no auditoría exhaustiva.
